@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset (large files)
+dataset/train/
+dataset/test/
+*.jpg
+*.png
+*.jpeg
+
+# Models (will upload to GitHub releases instead)
+checkpoints/*.pkl
+checkpoints/*.h5
+*.pkl
+*.h5
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules
+node_modules/
+frontend/build/
+frontend/dist/
+
+# Logs
+*.log
