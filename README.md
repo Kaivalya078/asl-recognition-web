@@ -4,6 +4,10 @@
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![React](https://img.shields.io/badge/React-18.0+-61DAFB)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C)
+![Deployment Status](https://img.shields.io/badge/Deployment-Live-success)
+![Backend](https://img.shields.io/badge/Backend-Render-46E3B7)
+![Frontend](https://img.shields.io/badge/Frontend-Vercel-000000)
+
 
 A high-performance real-time American Sign Language (ASL) recognition system using deep learning. Achieves **99.17% accuracy** with **4.3ms inference time** on 29 ASL classes (A-Z + del, nothing, space).
 
@@ -61,7 +65,7 @@ A high-performance real-time American Sign Language (ASL) recognition system usi
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/asl-recognition-web.git
+git clone https://github.com/Kaivalya078/asl-recognition-web.git
 cd asl-recognition-web
 ```
 
