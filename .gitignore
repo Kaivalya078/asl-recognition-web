@@ -7,44 +7,123 @@ __pycache__/
 env/
 venv/
 ENV/
+build/
+develop-eggs/
+dist/   
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+*.whl
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+!checkpoints/hybrid_model.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Unit test / coverage
+.coverage
 .pytest_cache/
+htmlcov/
 
-# Jupyter Notebooks
-.ipynb_checkpoints/
-*.ipynb_checkpoints
+# Node / React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
 
-# Dataset (large files)
-dataset/train/
-dataset/test/
-*.jpg
-*.png
-*.jpeg
+# Production build
+/frontend/build
+/frontend/dist
 
-# Models (will upload to GitHub releases instead)
-checkpoints/*.pkl
-checkpoints/*.h5
-*.pkl
-*.h5
-
-# Environment
-.env
+# React environment
 .env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
 
 # OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# IDEs
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
 
-# Node modules
-node_modules/
-frontend/build/
-frontend/dist/
+# Dataset (too large for GitHub)
+dataset/
+data/
+asl_alphabet_train/
+asl_alphabet_test/
+*.zip
+*.tar.gz
+*.rar
 
-# Logs
-*.log
+# Model checkpoints (except production model)
+checkpoints/backup/
+checkpoints/experiments/
+checkpoints/*_epoch_*.pth
+wandb/
+
+# Test outputs
+confusion_matrix.png
+confusion_matrix.jpg
+per_class_accuracy.png
+per_class_accuracy.jpg
+confidence_distribution.png
+confidence_distribution.jpg
+inference_time.png
+inference_time.jpg
+classification_report.txt
+*.csv
+results/
+
+# Cache
+.cache/
+*.cache
+.parcel-cache
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Misc
+*.bak
+*.tmp
+*.temp
+.pytest_cache/
